@@ -1,6 +1,10 @@
  # basic C++ Projects
 A collection of beginner-friendly C++ console applications and utility programs created to practice core programming fundamentals, control structures, and standard libraries.
-1. **Temperature Converter** – A basic temperature conversion program designed to practice `if-else` conditional statements and relational/logical operators. It strengthens core conditional logic and input handling in C++.
+
+1. **Temperature Converter** – A command-line temperature conversion utility that takes a numeric temperature value along with user-selected input and target units to convert between four scales: **Kelvin (K)**, **Fahrenheit (°F)**, **Celsius (°C)**, and **Rankine (°R)**.
+   - **Supported Conversions:** Handles all 12 unit-to-unit conversion paths across Kelvin, Fahrenheit, Celsius, and Rankine using standard conversion formulas.
+   - **Input Validation:** Checks for unrecognized unit selections and displays an error message (`"invalid unit"`) when an invalid option is entered.
+   - **Core Concepts Practiced:** Built to strengthen `if-else` conditional statements, relational and logical operators, floating-point arithmetic expressions, and console input/output handling in C++.
    
 2. **Console Calculator** – A multi-operation calculator program that takes two numeric inputs and performs user-selected operations including addition, subtraction, multiplication, division, and exponentiation using the `<cmath>` `pow()` function. Features division-by-zero validation and serves as practice for arithmetic operators, edge-case error handling, and type-precision differences across numeric data types (`int`, `float`, `double`, `long double`).
 
